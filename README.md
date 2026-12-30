@@ -14,7 +14,3 @@ Local vegetable vendors track daily sales, changing mandi rates, and leftover st
 - `reflection.md` — Key learnings from the 24-hour field assignment
 - `ai-chats/` — AI conversation exports used during the assignment
 
-## How to Run
-On Windows (PowerShell / VS Code Terminal):
-```bash
-py mandi_helper.py
