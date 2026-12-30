@@ -14,3 +14,6 @@ Local vegetable vendors track daily sales, changing mandi rates, and leftover st
 - `reflection.md` — Key learnings from the 24-hour field assignment
 - `ai-chats/` — AI conversation exports used during the assignment
 
+## Demo Video
+- [Watch Walkthrough Video](https://drive.google.com/file/d/1K_xURu1SwGjJyjxEptvfbSBKmSYcafuU/view?usp=sharing)
+
