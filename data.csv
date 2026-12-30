@@ -1,0 +1,26 @@
+timestamp,item,qty_kg,price_per_kg,total_rs,note
+6:08 PM,aalu,3.0,20,60,customer ne nye aalu maange
+6:12 PM,pyaaz,2.5,40,100,regular customer
+6:14 PM,matar,1.0,50,50,customer bola matar taazi h
+6:22 PM,gobhi,0.5,40,20,customer bhot khush the
+6:39 PM,dhaniya,0.3,200,60,8 gaddi aayi thi
+6:52 PM,gajar,5.0,30,150,gajar bhot meethi thi
+7:02 PM,kela,1.5,60,90,dedh darjan
+7:11 PM,karela,0.5,60,30,customer ne kaha karela sookha hua h
+7:16 PM,kheera,2.0,40,80,desi kheera
+7:21 PM,adrak,0.25,80,20,customer ne kha aaj adrak sasta h
+7:28 PM,mooli,3.0,20,60,aaj mooli sasti mili
+7:29 PM,bhindi,0.5,60,30,aaj bhindi jldi bik gyi
+7:35 PM,nimbu,0.2,200,40,aaj nimbu bahut raseele h
+7:42 PM,baingan,1.0,50,50,customer ne patle baingan liye
+7:49 PM,tamatar,2.0,30,60,customer ne pakka hua manga
+7:53 PM,lauki,1.0,40,40,customer ne gol wali lauki li
+8:03 PM,shimla mirch,0.5,50,25,customer ne laal wale shimla mirch ke baare me pucha
+8:11 PM,palak,1.0,40,40,20 gaddi aayi thi
+8:22 PM,beans,0.5,60,30,customer pe khulle pese nhi the
+8:33 PM,methi,1.0,60,60,customer ne methi katva kr li
+8:39 PM,mushroom,0.5,80,80,aaj 15 dabbe aaye the (per dabba/packet rate)
+8:45 PM,corn,0.2,40,40,10 dabbe aaye the (per dabba/packet rate)
+8:49 PM,papita,2.0,60,120,customer ne papita check krke liya
+8:53 PM,amla,0.5,120,60,amla khatam ho gye
+8:57 PM,pudina,0.2,20,20,10 gaddi aayi thi (per gaddi rate)
